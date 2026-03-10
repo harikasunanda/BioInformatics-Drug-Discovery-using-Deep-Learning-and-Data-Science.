@@ -1,8 +1,6 @@
 # BioInformatics-Drug-Discovery-using-Deep-Learning-and-Data-Science.
 It's a Bioinformatics Drug Discovery Using Deep Learning and Data Science and I'm using Argus Lab for the molecular docking.
 
-# Drug Discovery using Deep Learning and Machine Learning
-
 ## Project Overview
 This project focuses on analyzing drug discovery data and predicting potential drug–target interactions using deep learning and machine learning techniques. The system performs data preprocessing, model training, prediction, and visualization to analyze relationships between biological features and drug response.
 
